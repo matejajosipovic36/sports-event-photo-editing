@@ -1,0 +1,7 @@
+{
+  "name": "sports-event-photo-editing",
+  "version": "1.0.0",
+  "description": "Edits whole sports matches and events in Lightroom Classic: selection, framing, colour, Denoise, review and delivery",
+  "license": "MIT-0",
+  "keywords": ["photography", "lightroom", "sports", "events", "culling"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "sports-event-photo-editing",
+  "description": "A Claude skill that edits whole sports matches and events in Lightroom Classic",
+  "owner": {
+    "name": "Skill maintainer"
+  },
+  "plugins": [
+    {
+      "name": "sports-event-photo-editing",
+      "source": "./plugins/sports-event-photo-editing",
+      "description": "From a card full of RAW photos to a finished, consistent gallery: selection, framing, colour, Denoise, review and delivery"
+    }
+  ]
+}

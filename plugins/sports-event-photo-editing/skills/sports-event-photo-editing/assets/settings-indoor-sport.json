@@ -1,0 +1,21 @@
+{
+ "base": {
+  "Contrast2012": 10,
+  "Texture": 0, "Clarity2012": 0, "Dehaze": 0,
+  "Vibrance": 10, "Saturation": 0,
+  "Sharpness": 40, "SharpenRadius": "+1.0", "SharpenDetail": 25, "SharpenEdgeMasking": 30,
+  "ColorNoiseReduction": 25,
+  "AutoLateralCA": 1
+ },
+ "auto": {
+  "use": ["Exposure2012", "Highlights2012", "Shadows2012", "Whites2012", "Blacks2012"],
+  "limits": {
+   "Exposure2012": [-0.3, 0.8],
+   "Highlights2012": [-55, 0],
+   "Shadows2012": [0, 45],
+   "Whites2012": [-20, 35],
+   "Blacks2012": [-30, 10]
+  }
+ },
+ "cameras": {}
+}

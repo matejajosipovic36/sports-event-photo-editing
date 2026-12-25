@@ -1,0 +1,32 @@
+name: Greška / Problem
+description: Nešto ne radi ili je uputstvo pogrešno. / Something does not work or an instruction is wrong.
+title: "[Greška / Problem] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Srpski ili engleski. **Ovo je javno:** ne šalji tuđe slike, imena, linkove ni putanje sa svog računara.
+        Serbian or English. **This is public:** no photos of other people, names, links or paths from your computer.
+  - type: textarea
+    id: what
+    attributes:
+      label: Šta se desilo, a šta si očekivao/la? / What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Šta si tražio/la od Claude-a, i poruka o grešci ako je ima / What you asked Claude to do, and the error message if there is one
+  - type: input
+    id: setup
+    attributes:
+      label: Sistem, verzija Lightrooma i aparat / System, Lightroom version and camera
+      placeholder: macOS 26, Lightroom Classic 16.1, Canon R6
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privatnost / Privacy
+      options:
+        - label: Nema tuđih slika ni privatnih podataka. / No photos of other people and no private data.
+          required: true
